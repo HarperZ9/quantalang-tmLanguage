@@ -1,3 +1,5 @@
+> **Archived (2026-11-25):** This repository has moved to [https://github.com/HarperZ9/buildlang/tree/main/editors/tmLanguage](https://github.com/HarperZ9/buildlang/tree/main/editors/tmLanguage). Active development and tests run there.
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HarperZ9/buildlang-tmLanguage/main/docs/art/hero-dark.svg">
   <img src="https://raw.githubusercontent.com/HarperZ9/buildlang-tmLanguage/main/docs/art/hero-light.svg" alt="buildlang-tmLanguage: TextMate grammar that highlights BuildLang .bld files in editors. A fine lattice of lines bulges outward around a bright core, as if seen through a lens, inside a ring." width="100%">
